@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       NAV
+  ======================================================= -->
+  <nav id="nav" aria-label="Site navigation">
+    <ul>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#hotel">Stay</a></li>
+      <li><a href="#dresscode">Attire</a></li>
+      <li><a href="#registry">Registry</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#photos">Photos</a></li>
+    </ul>
+  </nav>
+
+  <!-- ======================================================
+       HERO
+  ======================================================= -->
+  <section id="hero" aria-label="Hero">
+    <div class="hero-monogram" id="hero-monogram"></div>
+    <div class="hero-names">
+      <span id="hero-name1"></span>
+      <span class="hero-amp">&amp;</span>
+      <span id="hero-name2"></span>
+    </div>
+    <div class="hero-date" id="hero-date"></div>
+    <div class="hero-venue" id="hero-venue-name"></div>
+
+    <div id="countdown" aria-label="Countdown to wedding">
+      <div class="countdown-unit" id="cd-days">
+        <span class="countdown-num">--</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-unit" id="cd-hours">
+        <span class="countdown-num">--</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-unit" id="cd-mins">
+        <span class="countdown-num">--</span>
+        <span class="countdown-label">Minutes</span>
+      </div>
+      <div class="countdown-unit" id="cd-secs">
+        <span class="countdown-num">--</span>
+        <span class="countdown-label">Seconds</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SCHEDULE
+  ======================================================= -->
+  <section id="schedule" class="section" aria-label="Schedule">
+    <div class="section-inner">
+      <span class="section-label">The Day</span>
+      <h2>Schedule</h2>
+      <hr class="divider" />
+
+      <div class="schedule-grid">
+        <div class="schedule-card" id="ceremony-time">
+          <span class="time"></span>
+          <h3>Ceremony</h3>
+          <p>Details to be announced.</p>
+        </div>
+        <div class="schedule-card" id="reception-time">
+          <span class="time"></span>
+          <h3>Reception</h3>
+          <p>Details to be announced.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       VENUE
+  ======================================================= -->
+  <section id="venue" class="section" aria-label="Venue">
+    <div class="section-inner">
+      <span class="section-label">Where</span>
+      <h2>The Venue</h2>
+      <hr class="divider" />
+
+      <div class="venue-details">
+        <strong id="venue-name"></strong>
+        <span id="venue-address"></span>
+      </div>
+      <p id="venue-desc" style="margin-top:1.2rem;color:var(--light-text);font-size:0.95rem;"></p>
+      <a id="venue-map-link" class="btn" href="#" target="_blank" rel="noopener">
+        View on Map
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       HOTEL / ACCOMMODATIONS
+  ======================================================= -->
+  <section id="hotel" class="section" aria-label="Accommodations">
+    <div class="section-inner">
+      <span class="section-label">Where to Stay</span>
+      <h2>Accommodations</h2>
+      <hr class="divider" />
+
+      <p>If you'd like to stay nearby, <strong id="hotel-name"></strong> is right on site.</p>
+      <a id="hotel-link" class="btn" href="#" target="_blank" rel="noopener">
+        Book Your Room
+      </a>
+      <p class="hotel-note" id="hotel-note"></p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DRESS CODE
+  ======================================================= -->
+  <section id="dresscode" class="section" aria-label="Dress code">
+    <div class="section-inner">
+      <span class="section-label">What to Wear</span>
+      <h2>Dress Code</h2>
+      <hr class="divider" />
+
+      <h3 id="dresscode-label"></h3>
+
+
+      <p id="dresscode-details" style="color:var(--light-text);font-size:0.95rem;max-width:520px;margin:0 auto;"></p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       REGISTRY
+  ======================================================= -->
+  <section id="registry" class="section" aria-label="Registry">
+    <div class="section-inner">
+      <span class="section-label">Gifts</span>
+      <h2>Registry</h2>
+      <hr class="divider" />
+
+      <p style="color:var(--light-text);">Your presence is the greatest gift of all. If you'd like to celebrate us further:</p>
+      <div class="registry-links" id="registry-links"></div>
+      <p id="registry-note" style="color:var(--light-text);font-style:italic;margin-top:1rem;"></p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       RSVP
+  ======================================================= -->
+  <section id="rsvp" class="section" aria-label="RSVP">
+    <div class="section-inner">
+      <span class="section-label">Join Us</span>
+      <h2>RSVP</h2>
+      <hr class="divider" />
+
+      <p class="rsvp-deadline" id="rsvp-deadline"></p>
+      <p>We can't wait to celebrate with you. Please let us know if you'll be joining us!</p>
+      <a id="rsvp-link" class="btn btn-gold" href="#" target="_blank" rel="noopener">
+        RSVP Now
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FAQ
+  ======================================================= -->
+  <section id="faq" class="section" aria-label="FAQ">
+    <div class="section-inner">
+      <span class="section-label">Questions?</span>
+      <h2>FAQ</h2>
+      <hr class="divider" />
+
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       PHOTOS
+  ======================================================= -->
+  <section id="photos" class="section" aria-label="Photos">
+    <div class="section-inner">
+      <span class="section-label">Us</span>
+      <h2>Photos</h2>
+      <hr class="divider" />
+
+      <div class="photo-grid" id="photo-grid"></div>
+      <div class="photos-placeholder" id="photos-placeholder"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ======================================================= -->
+  <footer>
+    <span class="footer-names" id="footer-names"></span>
+    <span id="footer-date"></span>
+    <br />
+    <span style="opacity:0.4;font-size:0.7rem;margin-top:0.4rem;display:inline-block;">
+      Made with love
+    </span>
+  </footer>
+
+  <!-- Scripts — config must load before script.js -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

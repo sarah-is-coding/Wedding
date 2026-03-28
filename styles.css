@@ -1,0 +1,558 @@
+/* ============================================================
+   AUTUMN WEDDING THEME
+   ============================================================ */
+
+/* --- Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Lato:wght@300;400&display=swap');
+
+/* --- Palette ---
+   --rust:      #A0522D  deep rust/sienna
+   --amber:     #C8860A  warm amber
+   --gold:      #D4A843  soft gold
+   --cream:     #FAF3E0  warm off-white
+   --bark:      #4A2C0A  dark bark brown
+   --forest:    #3A4A2F  deep forest green
+   --fog:       #F0E8D5  lighter parchment
+   --text:      #2E1B0E  near-black warm brown
+*/
+
+:root {
+  --rust:    #A0522D;
+  --amber:   #C8860A;
+  --gold:    #D4A843;
+  --cream:   #FAF3E0;
+  --bark:    #4A2C0A;
+  --forest:  #3A4A2F;
+  --fog:     #F0E8D5;
+  --text:    #2E1B0E;
+  --light-text: #6B4226;
+
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans:  'Lato', sans-serif;
+}
+
+/* --- Reset & Base --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--bark);
+  margin-bottom: 0.4em;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: var(--rust);
+  margin-bottom: 0.3em;
+}
+
+p { margin-bottom: 1em; }
+p:last-child { margin-bottom: 0; }
+
+a {
+  color: var(--rust);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--amber); }
+
+/* --- Utilities --- */
+.section-label {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.5em;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(to right, var(--gold), var(--rust));
+  margin: 1.2em auto 2em;
+  border: none;
+}
+
+.leaf-sep {
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin: 0 0.4em;
+  opacity: 0.7;
+  user-select: none;
+}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+#nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  transition: background 0.3s, box-shadow 0.3s;
+  padding: 1rem 2rem;
+}
+
+#nav.scrolled {
+  background: rgba(250, 243, 224, 0.97);
+  box-shadow: 0 2px 12px rgba(74,44,10,0.12);
+}
+
+#nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#nav a {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cream);
+  transition: color 0.2s;
+}
+
+#nav.scrolled a {
+  color: var(--bark);
+}
+
+#nav a:hover { color: var(--gold); }
+#nav.scrolled a:hover { color: var(--rust); }
+
+/* ============================================================
+   HERO
+   ============================================================ */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background:
+    linear-gradient(to bottom, rgba(46,27,14,0.52) 0%, rgba(46,27,14,0.3) 60%, rgba(250,243,224,1) 100%),
+    url('photos/hero.jpg') center/cover no-repeat;
+  background-color: var(--bark); /* fallback if no photo */
+}
+
+.hero-monogram {
+  font-family: var(--serif);
+  font-size: clamp(4rem, 12vw, 9rem);
+  font-style: italic;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 0.2em;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+.hero-names {
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  color: #fff;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.4);
+}
+
+.hero-amp {
+  font-style: italic;
+  color: var(--gold);
+  margin: 0 0.4em;
+}
+
+.hero-date {
+  margin-top: 1rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  text-shadow: 0 1px 6px rgba(0,0,0,0.3);
+}
+
+.hero-venue {
+  margin-top: 0.4rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+}
+
+/* --- Countdown --- */
+#countdown {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown-num {
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.3);
+}
+
+.countdown-label {
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  margin-top: 0.2em;
+}
+
+/* ============================================================
+   SECTIONS — shared
+   ============================================================ */
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.section:nth-child(even) {
+  background: var(--fog);
+}
+
+.section-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   SCHEDULE
+   ============================================================ */
+.schedule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.schedule-card {
+  background: var(--cream);
+  border: 1px solid rgba(160,82,45,0.2);
+  border-top: 3px solid var(--rust);
+  padding: 1.8rem;
+  border-radius: 2px;
+}
+
+.schedule-card .time {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--amber);
+  display: block;
+  margin-bottom: 0.2em;
+}
+
+.schedule-card p {
+  font-size: 0.9rem;
+  color: var(--light-text);
+}
+
+/* ============================================================
+   VENUE
+   ============================================================ */
+.venue-details {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  line-height: 2;
+}
+
+.venue-details strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--bark);
+  margin-bottom: 0.2em;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75em 2.2em;
+  background: var(--rust);
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border: 2px solid var(--rust);
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--rust);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--rust);
+}
+
+.btn-outline:hover {
+  background: var(--rust);
+  color: #fff;
+}
+
+/* ============================================================
+   HOTEL
+   ============================================================ */
+.hotel-note {
+  font-size: 0.9rem;
+  color: var(--light-text);
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* ============================================================
+   DRESS CODE
+   ============================================================ */
+.dress-swatch-row {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  margin: 1.5rem 0 1rem;
+  flex-wrap: wrap;
+}
+
+.swatch {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.6);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* Crossed-out "avoid" swatches */
+.swatch-avoid {
+  opacity: 0.85;
+}
+
+.swatch-avoid::before,
+.swatch-avoid::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: 2.5px;
+  background: rgba(30,10,5,0.75);
+  border-radius: 2px;
+}
+
+.swatch-avoid::before { transform: translateY(-50%) rotate(45deg); }
+.swatch-avoid::after  { transform: translateY(-50%) rotate(-45deg); }
+
+.swatch-avoid-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light-text);
+  margin: 0 0 1rem;
+  opacity: 0.7;
+}
+
+/* ============================================================
+   REGISTRY
+   ============================================================ */
+.registry-links {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+/* ============================================================
+   RSVP
+   ============================================================ */
+#rsvp {
+  background: var(--bark);
+  color: var(--cream);
+}
+
+#rsvp h2 { color: var(--gold); }
+#rsvp .section-label { color: rgba(212,168,67,0.7); }
+#rsvp .divider { background: linear-gradient(to right, var(--gold), var(--amber)); }
+#rsvp p { color: rgba(250,243,224,0.85); }
+
+.rsvp-deadline {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.btn-gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bark);
+}
+
+.btn-gold:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-list {
+  text-align: left;
+  margin-top: 2rem;
+}
+
+details {
+  border-bottom: 1px solid rgba(160,82,45,0.2);
+  padding: 1.1rem 0;
+}
+
+details:first-child { border-top: 1px solid rgba(160,82,45,0.2); }
+
+summary {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: var(--bark);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+summary::after {
+  content: '+';
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  color: var(--rust);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+details[open] summary::after {
+  transform: rotate(45deg);
+}
+
+details p {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  color: var(--light-text);
+  padding-left: 0.2rem;
+}
+
+/* ============================================================
+   PHOTOS
+   ============================================================ */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  display: block;
+  border: 4px solid var(--fog);
+  box-shadow: 0 2px 10px rgba(74,44,10,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(74,44,10,0.2);
+}
+
+.photos-placeholder {
+  margin-top: 2rem;
+  padding: 3rem;
+  border: 2px dashed rgba(160,82,45,0.3);
+  color: var(--light-text);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer {
+  background: var(--bark);
+  color: rgba(250,243,224,0.6);
+  text-align: center;
+  padding: 2.5rem 2rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+footer .footer-names {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-style: italic;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.4em;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 640px) {
+  .schedule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #nav ul {
+    gap: 1rem;
+  }
+}
