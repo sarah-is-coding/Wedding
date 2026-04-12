@@ -6,8 +6,8 @@
 const CONFIG = {
 
   // --- Couple ---
-  partner1: "Greg Thatcher",
-  partner2: "Sarah Murdock",
+  partner1: "Sarah Murdock",
+  partner2: "Greg Thatcher",
 
   // --- Date & Time ---
   weddingDate: "October 10, 2026",          // display string

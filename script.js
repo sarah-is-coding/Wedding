@@ -15,12 +15,12 @@ document.addEventListener('DOMContentLoaded', () => {
 function buildPage() {
   setMeta();
   buildHero();
-  buildSchedule();
   buildVenue();
+  buildSchedule();
   buildHotel();
+  buildRsvp();
   buildDressCode();
   buildRegistry();
-  buildRsvp();
   buildFaq();
   buildPhotos();
   buildFooter();

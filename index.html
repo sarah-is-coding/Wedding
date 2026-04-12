@@ -13,12 +13,12 @@
   ======================================================= -->
   <nav id="nav" aria-label="Site navigation">
     <ul>
-      <li><a href="#schedule">Schedule</a></li>
       <li><a href="#venue">Venue</a></li>
+      <li><a href="#schedule">Schedule</a></li>
       <li><a href="#hotel">Stay</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
       <li><a href="#dresscode">Attire</a></li>
       <li><a href="#registry">Registry</a></li>
-      <li><a href="#rsvp">RSVP</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#photos">Photos</a></li>
     </ul>
@@ -58,6 +58,26 @@
   </section>
 
   <!-- ======================================================
+       VENUE
+  ======================================================= -->
+  <section id="venue" class="section" aria-label="Venue">
+    <div class="section-inner">
+      <span class="section-label">Where</span>
+      <h2>The Venue</h2>
+      <hr class="divider" />
+
+      <div class="venue-details">
+        <strong id="venue-name"></strong>
+        <span id="venue-address"></span>
+      </div>
+      <p id="venue-desc" style="margin-top:1.2rem;color:var(--light-text);font-size:0.95rem;"></p>
+      <a id="venue-map-link" class="btn" href="#" target="_blank" rel="noopener">
+        View on Map
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================================================
        SCHEDULE
   ======================================================= -->
   <section id="schedule" class="section" aria-label="Schedule">
@@ -82,26 +102,6 @@
   </section>
 
   <!-- ======================================================
-       VENUE
-  ======================================================= -->
-  <section id="venue" class="section" aria-label="Venue">
-    <div class="section-inner">
-      <span class="section-label">Where</span>
-      <h2>The Venue</h2>
-      <hr class="divider" />
-
-      <div class="venue-details">
-        <strong id="venue-name"></strong>
-        <span id="venue-address"></span>
-      </div>
-      <p id="venue-desc" style="margin-top:1.2rem;color:var(--light-text);font-size:0.95rem;"></p>
-      <a id="venue-map-link" class="btn" href="#" target="_blank" rel="noopener">
-        View on Map
-      </a>
-    </div>
-  </section>
-
-  <!-- ======================================================
        HOTEL / ACCOMMODATIONS
   ======================================================= -->
   <section id="hotel" class="section" aria-label="Accommodations">
@@ -115,6 +115,23 @@
         Book Your Room
       </a>
       <p class="hotel-note" id="hotel-note"></p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       RSVP
+  ======================================================= -->
+  <section id="rsvp" class="section" aria-label="RSVP">
+    <div class="section-inner">
+      <span class="section-label">Join Us</span>
+      <h2>RSVP</h2>
+      <hr class="divider" />
+
+      <p class="rsvp-deadline" id="rsvp-deadline"></p>
+      <p>We can't wait to celebrate with you. Please let us know if you'll be joining us!</p>
+      <a id="rsvp-link" class="btn btn-gold" href="#" target="_blank" rel="noopener">
+        RSVP Now
+      </a>
     </div>
   </section>
 
@@ -146,23 +163,6 @@
       <p style="color:var(--light-text);">Your presence is the greatest gift of all. If you'd like to celebrate us further:</p>
       <div class="registry-links" id="registry-links"></div>
       <p id="registry-note" style="color:var(--light-text);font-style:italic;margin-top:1rem;"></p>
-    </div>
-  </section>
-
-  <!-- ======================================================
-       RSVP
-  ======================================================= -->
-  <section id="rsvp" class="section" aria-label="RSVP">
-    <div class="section-inner">
-      <span class="section-label">Join Us</span>
-      <h2>RSVP</h2>
-      <hr class="divider" />
-
-      <p class="rsvp-deadline" id="rsvp-deadline"></p>
-      <p>We can't wait to celebrate with you. Please let us know if you'll be joining us!</p>
-      <a id="rsvp-link" class="btn btn-gold" href="#" target="_blank" rel="noopener">
-        RSVP Now
-      </a>
     </div>
   </section>
 
