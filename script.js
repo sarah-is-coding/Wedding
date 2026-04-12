@@ -17,9 +17,9 @@ function buildPage() {
   buildHero();
   buildVenue();
   buildSchedule();
-  buildHotel();
   buildRsvp();
   buildDressCode();
+  buildHotel();
   buildRegistry();
   buildFaq();
   buildPhotos();
