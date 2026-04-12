@@ -43,17 +43,17 @@ const CONFIG = {
     details: "Wear whatever makes you feel great. Our only ask: please avoid vibrant colors and terracotta."
   },
 
-  // --- Registry ---
+  // --- Registry & Giving ---
   registry: [
-    // { store: "Store Name", url: "#" },
-    // { store: "Another Store", url: "#" },
+    { store: "Registry (Listful)", url: "https://www.listful.com/sgmdoc7/list/wedding-125e6957" },
+    { store: "Send a Gift via Venmo", url: "https://venmo.com/u/sgracem0" },
   ],
-  registryNote: "Registry details coming soon!",
+  registryNote: "",
 
   // --- RSVP ---
   rsvp: {
     deadline: "August 1, 2026",
-    formUrl: "#",   // <-- replace with Google Form or Zola/The Knot RSVP link
+    formUrl: "https://quikrsvp.com/sarah-greg-wedding-qog7",
     note: "Kindly reply by August 1, 2026."
   },
 
