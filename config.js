@@ -13,12 +13,12 @@ const CONFIG = {
   weddingDate: "October 10, 2026",          // display string
   weddingDateISO: "2026-10-10",             // used for countdown timer
   ceremony: {
-    time: "TBD",
-    details: ""
+    time: "2:30 PM",
+    details: "Please be seated by 2:15 PM."
   },
   reception: {
-    time: "TBD",
-    details: ""
+    time: "3:00 PM",
+    details: "Cocktail hour and entertainment until dinner at 4:30 PM, followed by dancing and mingling."
   },
 
   // --- Venue ---
@@ -27,20 +27,18 @@ const CONFIG = {
     address: "1098 Ashland County Road 3006",
     cityStateZip: "Perrysville, OH 44864",
     mapsUrl: "https://maps.google.com/?q=Mohican+Lodge+and+Conference+Center+Perrysville+OH",
-    description: "Nestled in the heart of Ohio's beautiful Mohican State Park, surrounded by autumn foliage."
   },
 
   // --- Hotel / Accommodations ---
   hotel: {
     name: "Mohican Lodge and Conference Center",
     bookingUrl: "https://www.mohicanlodge.com/lodging",
-    note: "A room block has been reserved. Use the link above to book at the group rate."
   },
 
   // --- Dress Code ---
   dressCode: {
-    label: "No strict dress code!",
-    details: "Wear whatever makes you feel great. Our only ask: please avoid vibrant colors and terracotta."
+    label: "Semi-Casual",
+    details: "Please avoid vibrant colors and terracotta."
   },
 
   // --- Registry & Giving ---
@@ -54,7 +52,7 @@ const CONFIG = {
   rsvp: {
     deadline: "August 1, 2026",
     formUrl: "https://quikrsvp.com/sarah-greg-wedding-qog7",
-    note: "Kindly reply by August 1, 2026."
+    note: "Kindly reply by August 10, 2026."
   },
 
   // --- FAQ ---
@@ -63,22 +61,6 @@ const CONFIG = {
       q: "Is there parking at the venue?",
       a: "Yes, free parking is available on site at Mohican Lodge."
     },
-    {
-      q: "Are children welcome?",
-      a: "We love your little ones! Please indicate the number of children when you RSVP."
-    },
-    {
-      q: "What should I do if I have dietary restrictions?",
-      a: "Please note any dietary restrictions in your RSVP and we will do our best to accommodate."
-    },
-    {
-      q: "Can I take photos during the ceremony?",
-      a: "We will have an unplugged ceremony — please keep phones and cameras away so you can be present with us. A photographer will capture every moment!"
-    },
-    {
-      q: "Will there be transportation to/from the venue?",
-      a: "Details TBD — check back closer to the date."
-    }
   ],
 
   // --- Photos ---
